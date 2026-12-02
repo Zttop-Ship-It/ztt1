@@ -1,0 +1,24 @@
+{
+  "style": {
+    "style_id": "botanical-vessel-infographic",
+    "version": "0.1.0",
+    "rules": [
+      {"id": "R01", "required": true, "instruction": "奶油纸底与淡叶脉底纹，深植物绿骨架，浅苔绿为中间层，少量暖金在主插画"},
+      {"id": "R02", "required": true, "instruction": "大书法标题引入，中央器皿微景观形成停留点，外围模块供查询"},
+      {"id": "R03", "required": true, "instruction": "双线弧环串联六枚等等级圆形图符，每个节点对应一项动作"},
+      {"id": "R04", "required": true, "instruction": "中央精细、图标简练，使用叶饰、细框和虚线组织资料"}
+    ]
+  },
+  "character": "一个有幼苗、香草、洒水壶和小径的瓷花盆微景观",
+  "environment": "顶部阳台光照分区，左侧工具和盆栽图鉴，底部观察记录和生长示意",
+  "narrative": "先读标题，看中央花盆，再沿环读看光、选盆、配土、播种、浇水、观察",
+  "mood": "清新、安静、有纸本植物图鉴感",
+  "technical": {
+    "orientation": "portrait",
+    "aspect_ratio": "1080:1527",
+    "image_count": 1,
+    "separate_images": true,
+    "exact_text": ["阳台有春", "春日阳台种植指南", "SPRING BALCONY GARDEN", "看光", "选盆", "配土", "播种", "浇水", "观察"],
+    "negative_constraints": ["排除水印及原图文案", "不生成图表数值或百分比", "避免难以识别的长段小字"]
+  }
+}

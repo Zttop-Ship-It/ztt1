@@ -1,0 +1,41 @@
+{
+  "style": {
+    "style_id": "quiet-night-amber",
+    "version": "0.1.0",
+    "identity": "A quiet, matte night illustration with a concentrated warm light guiding the eye.",
+    "rules": [
+      {
+        "id": "R01",
+        "required": true,
+        "instruction": "Use expansive muted cool tones for the setting and concentrate a small amber glow at the first focal point. The garden lamp carries the warmth; cool blue glass and foliage create the large cool background."
+      },
+      {
+        "id": "R02",
+        "required": true,
+        "instruction": "Keep focal contours clear and soften distant edges with lower contrast. Keep the shade and near leaves clear and soften distant glazing seams."
+      },
+      {
+        "id": "R03",
+        "required": true,
+        "instruction": "Concentrate fine linework near the focus, use simplified matte color blocks elsewhere, and leave light paper grain in lighter areas. Use fine lines on the shade and selected lit leaves, and simplify the distant foliage."
+      }
+    ]
+  },
+  "character": "Draw one greenhouse and a garden lamp illuminating a nearby potted plant.",
+  "environment": "Cool blue glazing and distant foliage enclose the space.",
+  "narrative": "Lead the eye from the foreground lamp shade through the lit leaves into the low-contrast glazing.",
+  "mood": "The cool darkness feels quiet, and the small lamp adds warmth.",
+  "technical": {
+    "aspect_ratio": "3:2",
+    "image_count": 1,
+    "separate_images": true,
+    "exact_text": [],
+    "composition": "A landscape matte illustration, with the lamp and near leaves at lower left and lower density toward the right.",
+    "locked_requirements": [
+      "no readable text"
+    ],
+    "negative_constraints": [
+      "lighthouses, sea, train stations, and watermarks"
+    ]
+  }
+}

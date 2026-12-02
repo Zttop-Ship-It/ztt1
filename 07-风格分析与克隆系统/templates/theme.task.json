@@ -1,0 +1,39 @@
+{
+  "task_id": "YOUR-TASK-ID",
+  "style_ref": {
+    "id": "YOUR-STYLE-ID",
+    "version": "0.1.0"
+  },
+  "export_status": "draft",
+  "content": {
+    "character": {
+      "zh": "",
+      "en": ""
+    },
+    "environment": {
+      "zh": "",
+      "en": ""
+    },
+    "narrative": {
+      "zh": "",
+      "en": ""
+    },
+    "mood": {
+      "zh": "",
+      "en": ""
+    }
+  },
+  "applications": [],
+  "spec": {
+    "aspect_ratio": null,
+    "image_count": null,
+    "separate_images": null,
+    "exact_text": [],
+    "composition": {
+      "zh": "",
+      "en": ""
+    },
+    "locked_requirements": [],
+    "negative_constraints": []
+  }
+}
