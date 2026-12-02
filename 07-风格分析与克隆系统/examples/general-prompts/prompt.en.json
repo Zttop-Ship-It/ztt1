@@ -1,0 +1,42 @@
+{
+  "style": {
+    "style_id": "quiet-night-amber",
+    "version": "0.1.0",
+    "identity": "A quiet, matte night illustration with a concentrated warm light guiding the eye.",
+    "rules": [
+      {
+        "id": "R01",
+        "required": true,
+        "instruction": "Use expansive muted cool tones for the setting and concentrate a small amber glow at the first focal point."
+      },
+      {
+        "id": "R02",
+        "required": true,
+        "instruction": "Keep focal contours clear and soften distant edges with lower contrast."
+      },
+      {
+        "id": "R03",
+        "required": true,
+        "instruction": "Concentrate fine linework near the focus, use simplified matte color blocks elsewhere, and leave light paper grain in lighter areas."
+      },
+      {
+        "id": "R04",
+        "required": true,
+        "instruction": "Apply only when (the task specifies on-image text). Reserve an uninterrupted low-detail area for the specified text and keep it dimmer than the first focal point."
+      }
+    ]
+  },
+  "character": "{{subject, count, and action}}",
+  "environment": "{{setting and spatial relationships}}",
+  "narrative": "{{visual path and tension}}",
+  "mood": "{{mood and visible treatment}}",
+  "technical": {
+    "composition": "{{composition and medium}}",
+    "aspect_ratio": null,
+    "image_count": null,
+    "separate_images": null,
+    "exact_text": [],
+    "locked_requirements": [],
+    "negative_constraints": []
+  }
+}

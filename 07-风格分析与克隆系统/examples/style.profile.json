@@ -1,0 +1,167 @@
+{
+  "style_id": "quiet-night-amber",
+  "version": "0.1.0",
+  "status": "provisional",
+  "identity": {
+    "zh": "安静夜景的哑光插画，借一处凝聚的暖光引导视线。",
+    "en": "A quiet, matte night illustration with a concentrated warm light guiding the eye."
+  },
+  "references": [
+    {
+      "id": "REF-01",
+      "role": "style",
+      "source_type": "hypothetical_description",
+      "visual_access": "not_applicable",
+      "description": "练习给定的文字参考为夜间车站插画。深蓝环境，暖色站亭窗口，远景边缘柔化，焦点细节高于背景。"
+    }
+  ],
+  "modules": {
+    "A1": {
+      "status": "provisional",
+      "observation": "暗色环境中的局部暖光为叙事线索。",
+      "reference_id": "REF-01"
+    },
+    "B1": {
+      "status": "provisional",
+      "observation": "大面积低饱和深蓝与小面积琥珀光对照。",
+      "reference_id": "REF-01"
+    },
+    "B2": {
+      "status": "provisional",
+      "observation": "亮部集中，暗处仍能辨认主要层次。",
+      "reference_id": "REF-01"
+    },
+    "B3": {
+      "status": "provisional",
+      "observation": "主体靠画面一侧，远处低对比，上部有连续留白。",
+      "reference_id": "REF-01"
+    },
+    "B4": {
+      "status": "provisional",
+      "observation": "环境占主要面积，焦点虽小仍容易辨认。",
+      "reference_id": "REF-01"
+    },
+    "C1": {
+      "status": "provisional",
+      "observation": "用哑光平面色块塑造形体，用细线描局部。",
+      "reference_id": "REF-01"
+    },
+    "C2": {
+      "status": "provisional",
+      "observation": "焦点边缘清楚，远处轮廓柔化。",
+      "reference_id": "REF-01"
+    },
+    "C3": {
+      "status": "provisional",
+      "observation": "窗框与附近部件细描，远景概括。",
+      "reference_id": "REF-01"
+    },
+    "C4": {
+      "status": "provisional",
+      "observation": "浅亮区域只有轻微纸纹。",
+      "reference_id": "REF-01"
+    },
+    "D1": {
+      "status": "provisional",
+      "observation": "站亭和站牌属于旧主题，可以替换。",
+      "reference_id": "REF-01"
+    },
+    "E1": {
+      "status": "provisional",
+      "observation": "焦点附近较密，留白区纹理和细节少。",
+      "reference_id": "REF-01"
+    },
+    "E2": {
+      "status": "provisional",
+      "observation": "第一眼落在暖窗，再到主体形体。",
+      "reference_id": "REF-01"
+    },
+    "E3": {
+      "status": "provisional",
+      "observation": "小暖亮和大冷暗形成主要张力。",
+      "reference_id": "REF-01"
+    }
+  },
+  "rules": [
+    {
+      "id": "R01",
+      "module": "B1",
+      "kind": "core",
+      "required": true,
+      "rule": {
+        "zh": "以大面积低饱和冷色组织环境，少量琥珀暖光集中于第一焦点。",
+        "en": "Use expansive muted cool tones for the setting and concentrate a small amber glow at the first focal point."
+      },
+      "evidence": [
+        {
+          "reference_id": "REF-01",
+          "section": "B1",
+          "type": "hypothetical_description"
+        }
+      ],
+      "condition": null,
+      "check": "缩小图像时暖色焦点先于背景被注意。"
+    },
+    {
+      "id": "R02",
+      "module": "C2",
+      "kind": "core",
+      "required": true,
+      "rule": {
+        "zh": "焦点轮廓清楚，远处边缘柔化并降低对比。",
+        "en": "Keep focal contours clear and soften distant edges with lower contrast."
+      },
+      "evidence": [
+        {
+          "reference_id": "REF-01",
+          "section": "C2",
+          "type": "hypothetical_description"
+        }
+      ],
+      "condition": null,
+      "check": "对比焦点和远处轮廓的清晰度及对比。"
+    },
+    {
+      "id": "R03",
+      "module": "E1",
+      "kind": "core",
+      "required": true,
+      "rule": {
+        "zh": "局部细线集中在焦点附近，外围用哑光概括色块，浅亮处保留轻微纸纹。",
+        "en": "Concentrate fine linework near the focus, use simplified matte color blocks elsewhere, and leave light paper grain in lighter areas."
+      },
+      "evidence": [
+        {
+          "reference_id": "REF-01",
+          "section": "E1",
+          "type": "hypothetical_description"
+        }
+      ],
+      "condition": null,
+      "check": "局部放大可见细线，外围呈现较低细节。"
+    },
+    {
+      "id": "R04",
+      "module": "B3",
+      "kind": "conditional",
+      "required": true,
+      "rule": {
+        "zh": "给指定文字留出连续低细节区域，并让文字亮度低于第一焦点。",
+        "en": "Reserve an uninterrupted low-detail area for the specified text and keep it dimmer than the first focal point."
+      },
+      "evidence": [
+        {
+          "reference_id": "REF-01",
+          "section": "B3",
+          "type": "hypothetical_description"
+        }
+      ],
+      "condition": {
+        "zh": "任务有指定上图文字",
+        "en": "the task specifies on-image text"
+      },
+      "check": "检查文案所在区域的背景密度、阅读和亮度。"
+    }
+  ],
+  "validation_scope": []
+}
