@@ -53,3 +53,7 @@ python3 export_prompts.py --profile examples/style.profile.json --template --out
 输出为 `prompt.zh.json`、`prompt.en.json`、`prompt.zh.short.txt` 和 `prompt.zh.full.txt`。脚本检查数据结构和必保规则是否映射，任务核心冲突、版本不符或使用占位符时会报错。脚本按已填写的双语内容生成文本。中英描述是否忠实、条件规则是否判定正确，由分析或审查环节按证据复核。
 
 课程依据为项目的《风格课程讲义》。复用了三层读图、十三项分析、六字段、主题替换和单变量修订。1.0 增加一套适用于网页、仓库与记忆的启动协议，并为四版提示词提供统一导出。
+
+## 风格字段补充
+
+- [字段参数词典与去内容化](%E5%AD%97%E6%AE%B5%E5%8F%82%E6%95%B0%E8%AF%8D%E5%85%B8%E4%B8%8E%E5%8E%BB%E5%86%85%E5%AE%B9%E5%8C%96.md)
