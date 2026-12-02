@@ -42,3 +42,7 @@
 - 收集人工记录时区分读者实际表现和设计师判断。多个评分者保留原始记录，汇总说明方法。
 
 [对照资料](https://github.com/fengbaifan/Infographic-Style-Repository/blob/de791bce5cc94f84cef9c022d04c5930cf2c1912/07-%E4%BF%A1%E6%81%AF%E8%BD%AE%E7%9B%98%E6%B5%8B%E5%AE%9A/02-%E4%BF%A1%E6%81%AF%E8%BD%AE%E7%9B%98%E4%BA%BA%E5%B7%A5%E9%87%8F%E5%8C%96%E6%8C%87%E6%A0%87%E4%BD%93%E7%B3%BB%E4%B8%8E%E8%AF%84%E5%88%86%E8%A1%A8.md)
+
+## 与风格分析及克隆交接
+
+记录线框和成品各自的读者任务、版本及证据。把真实评分或未实测状态交回 07 第 08 步。 [查看交接表](../../07-风格分析与克隆系统/templates/infographic.handoff.md)。
