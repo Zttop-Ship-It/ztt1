@@ -1,0 +1,238 @@
+{
+  "style_id": "botanical-vessel-infographic",
+  "version": "0.1.0",
+  "status": "provisional",
+  "identity": {
+    "zh": "国风植物图鉴式信息图",
+    "en": "Chinese botanical-guide infographic"
+  },
+  "references": [
+    {
+      "id": "REF-01",
+      "role": "style",
+      "description": "用户提供的《清茗雅韵》茶文化信息图",
+      "visual_access": "observed",
+      "redistribution": "permission_unverified"
+    }
+  ],
+  "modules": {
+    "A1": {
+      "status": "provisional",
+      "observation": "书法、叶片角饰、传统纹样、器皿微景观、现代图表同页",
+      "interpretation": "候选风格为国风植物图鉴式信息图，以插画营造主题，以模块承载阅读",
+      "reference_id": "REF-01"
+    },
+    "B1": {
+      "status": "provisional",
+      "observation": "深茶绿标题、鼠尾草及橄榄绿中间层、浅奶油底、少量橙金",
+      "interpretation": "深色负责标题与骨架，淡色退为底，暖色集中在情景",
+      "reference_id": "REF-01"
+    },
+    "B2": {
+      "status": "provisional",
+      "observation": "插画后有淡黄圆光，图表区未见强投影",
+      "interpretation": "图面主要靠平涂和明度分层；圆光形成画面焦点，绘制媒介为推断",
+      "reference_id": "REF-01"
+    },
+    "B3": {
+      "status": "provisional",
+      "observation": "上分头部、左有资料栏、中心大碗与向右展开的环线、下布多个模块",
+      "interpretation": "外围信息环绕主故事，环线提供序列方向",
+      "reference_id": "REF-01"
+    },
+    "B4": {
+      "status": "provisional",
+      "observation": "书法字明显大于正文，核心器皿大于等大的重复圆标",
+      "interpretation": "大主视觉、小步骤和小资料形成三级大小关系，具体比例随任务变化",
+      "reference_id": "REF-01"
+    },
+    "C1": {
+      "status": "provisional",
+      "observation": "山形、盆沿、建筑、图符主要由清楚色块和细线组成",
+      "interpretation": "插画与线性符号各自承担叙事、导航，保留一致的线色",
+      "reference_id": "REF-01"
+    },
+    "C2": {
+      "status": "provisional",
+      "observation": "图标与标题清晰，背景大叶脉低对比，中景细线叠加",
+      "interpretation": "前景和读图边界优先，底纹让给文字和内容",
+      "reference_id": "REF-01"
+    },
+    "C3": {
+      "status": "provisional",
+      "observation": "茶碗装饰多、中景细描，流程节点简化成单动作符号",
+      "interpretation": "把细节预算留给情景，辅助图标可快速识别",
+      "reference_id": "REF-01"
+    },
+    "C4": {
+      "status": "provisional",
+      "observation": "奶油底叠淡叶脉，标题有颗粒或磨损感，碗沿有描金感",
+      "interpretation": "纸本感和细纹用于营造视觉调性；未确认真实纸材",
+      "reference_id": "REF-01"
+    },
+    "D1": {
+      "status": "provisional",
+      "observation": "茶碗、茶园、古建、人物、工序动作、茶图鉴",
+      "interpretation": "这些是参考的题材承担者。可迁移的关系是「器皿承载微景观、圆节点承载动作」",
+      "reference_id": "REF-01"
+    },
+    "E1": {
+      "status": "provisional",
+      "observation": "多栏小文、图表与样本矩阵围住中央插画，卡片内有细边和间距",
+      "interpretation": "建立博物展板式密度，主视觉和资料卡仍要分组",
+      "reference_id": "REF-01"
+    },
+    "E2": {
+      "status": "provisional",
+      "observation": "大字、圆光后的微景观及重复工序环",
+      "interpretation": "形成主题入口、图像停留点和可追踪路径",
+      "reference_id": "REF-01"
+    },
+    "E3": {
+      "status": "provisional",
+      "observation": "大器皿对小圆图标、深色标题对淡纹理、丰富中心对线性外围",
+      "interpretation": "用尺度、明暗和繁简同时区分信息层级",
+      "reference_id": "REF-01"
+    }
+  },
+  "rules": [
+    {
+      "id": "R01",
+      "module": "B1",
+      "kind": "core",
+      "required": true,
+      "rule": {
+        "zh": "奶油纸底与淡叶脉底纹，深植物绿骨架，浅苔绿为中间层，少量暖金在主插画",
+        "en": "Use cream paper and faint botanical veins, deep green structural lines, intermediate moss green, and sparse warm gold in the main illustration"
+      },
+      "evidence": [
+        {
+          "reference_id": "REF-01",
+          "section": "E06",
+          "type": "visual_observation"
+        }
+      ],
+      "condition": null,
+      "check": "检查底纹与文字的对比"
+    },
+    {
+      "id": "R02",
+      "module": "B3",
+      "kind": "core",
+      "required": true,
+      "rule": {
+        "zh": "大书法标题引入，中央器皿微景观形成停留点，外围模块供查询",
+        "en": "Lead with an oversized calligraphic title, use a central vessel world as a focal stop, and arrange lookup modules around it"
+      },
+      "evidence": [
+        {
+          "reference_id": "REF-01",
+          "section": "E01",
+          "type": "visual_observation"
+        },
+        {
+          "reference_id": "REF-01",
+          "section": "E03",
+          "type": "visual_observation"
+        },
+        {
+          "reference_id": "REF-01",
+          "section": "E05",
+          "type": "visual_observation"
+        }
+      ],
+      "condition": null,
+      "check": "确认标题、器皿和资料层级"
+    },
+    {
+      "id": "R03",
+      "module": "E2",
+      "kind": "core",
+      "required": true,
+      "rule": {
+        "zh": "用双线弧环串联等等级圆图符，每个节点对应一个动作，节点数随任务变化。",
+        "en": "Link equal-rank circular pictograms along a double-line arc, one action per node. Let the task determine the node count."
+      },
+      "evidence": [
+        {
+          "reference_id": "REF-01",
+          "section": "E04",
+          "type": "visual_observation"
+        }
+      ],
+      "condition": null,
+      "check": "确认图符动作配对和顺序"
+    },
+    {
+      "id": "R04",
+      "module": "C3",
+      "kind": "core",
+      "required": true,
+      "rule": {
+        "zh": "中央精细、图标简练，使用叶饰、细框和虚线组织资料",
+        "en": "Draw a rich center and simple icons with leaf emblems, fine frames, and dotted enclosures"
+      },
+      "evidence": [
+        {
+          "reference_id": "REF-01",
+          "section": "E03",
+          "type": "visual_observation"
+        },
+        {
+          "reference_id": "REF-01",
+          "section": "E05",
+          "type": "visual_observation"
+        }
+      ],
+      "condition": null,
+      "check": "检查插画细绘与外围可读性"
+    },
+    {
+      "id": "C01",
+      "module": "E1",
+      "kind": "conditional",
+      "required": true,
+      "rule": {
+        "zh": "保持字段映射、值和单位",
+        "en": "Preserve mappings, values and units"
+      },
+      "evidence": [
+        {
+          "reference_id": "REF-01",
+          "section": "E05",
+          "type": "visual_observation"
+        }
+      ],
+      "condition": {
+        "zh": "有可复核数据",
+        "en": "Verifiable data are available"
+      },
+      "check": "核对尺度、数值和图例"
+    },
+    {
+      "id": "C02",
+      "module": "B3",
+      "kind": "conditional",
+      "required": true,
+      "rule": {
+        "zh": "按已验证顺序使用时间轴",
+        "en": "Use a timeline in the verified order"
+      },
+      "evidence": [
+        {
+          "reference_id": "REF-01",
+          "section": "E02",
+          "type": "visual_observation"
+        }
+      ],
+      "condition": {
+        "zh": "有可靠日期或阶段",
+        "en": "Reliable dates or stages are available"
+      },
+      "check": "核对日期和阶段顺序"
+    }
+  ],
+  "validation_scope": [
+    "单次主题迁移样稿已生成，实际读者测试未知"
+  ]
+}
