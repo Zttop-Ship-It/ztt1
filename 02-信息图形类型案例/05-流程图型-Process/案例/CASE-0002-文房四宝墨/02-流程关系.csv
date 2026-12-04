@@ -1,0 +1,5 @@
+relation_id,source_node_id,target_node_id,relation_type,evidence_status,verified_process_relation
+R01,N01,N02,visual_path_inference,inferred,no
+R02,N02,N03,visual_path_inference,inferred,no
+R03,N03,N04,visual_path_inference,inferred,no
+R04,N04,N05,visual_path_inference,inferred,no
