@@ -1,6 +1,0 @@
-ink_type_id,ink_type,indicator_name,value,unit,evidence_status
-I01,松烟墨,扩散率,,,not_reliably_readable
-I01,松烟墨,发墨率,,,not_reliably_readable
-I02,油烟墨,耐水性,,,not_reliably_readable
-I02,油烟墨,粘度,,,not_reliably_readable
-I03,炭黑墨,浓度,,,not_reliably_readable
